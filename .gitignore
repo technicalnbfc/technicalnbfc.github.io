@@ -10,6 +10,7 @@ _site/
 .eslintrc.json
 workspace.code-workspace
 Gemfile.lock
+*.swap
 
 ### VisualStudioCode ###
 .vscode/*

@@ -1,5 +1,5 @@
 # Use the official Ruby 3.3 image based on Debian's Trixie release
-FROM ruby:3.3-bookworm
+FROM docker.io/library/ruby:3.3-bookworm
 
 # Install Jekyll's build dependencies.
 # The 'build-essential' package includes tools like 'gcc' and 'make'
